@@ -4,9 +4,9 @@
 
 Thanks to everyone who supports these open-source projects. Newest first; names are shown masked as they appear in the payment record, without amounts.
 
-想换成别的昵称或附上 GitHub 主页，可以在任一仓库提个 Issue，或在公众号私信告诉我。
+想换成别的昵称或附上 GitHub 主页，可以在任一仓库提个 Issue、加 QQ 177183719，或在公众号私信告诉我。
 
-If you'd like a different name or a link to your GitHub profile, open an issue in any of the repositories.
+If you'd like a different name or a link to your GitHub profile, open an issue in any of the repositories or message me on QQ (177183719).
 
 | 昵称 / Name | 时间 / Date |
 |---|---|
